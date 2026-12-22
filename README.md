@@ -1,6 +1,6 @@
 # Hi, I'm Gabriel 👋
 
-**Data Engineer at Chile's National Statistics Institute (INE)** · Santiago, Chile
+**i do stuff with data ** · Santiago, Chile
 
 Currently building solutions, data pipelines and automation for official agricultural statistics.
 
