@@ -7,7 +7,7 @@ Currently building solutions, data pipelines and automation for official agricul
 ## What I do
 
 - Design and maintain pipelines on **AWS** (Glue/PySpark, MWAA/Airflow, S3-style storage with MinIO) for national survey data
-- Automate statistical products: bulletins, tabulados and data dictionaries that used to take hours by hand
+- Automate statistical products: bulletins, reports and dashboards that used to take hours by hand
 - Validate and document methodology so results are reproducible
 - Pilot ML on geospatial and satellite data (national cereal crop tracker, based on WorldCereal and Crop4sense)
 
